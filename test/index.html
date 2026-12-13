@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080d18">
+  <title>Nirob TV | Live TV Portal</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/hls.js@latest"></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#"><span class="brand-mark">▶</span><span>NIROB <b>TV</b><small>LIVE STREAMING PORTAL</small></span></a>
+    <div class="top-actions"><span class="live-dot"></span><span>লাইভ টিভি</span></div>
+  </header>
+
+  <main class="page">
+    <section class="hero">
+      <div>
+        <p class="eyebrow">আপনার পছন্দের চ্যানেল, এক জায়গায়</p>
+        <h1>স্বাগতম <span>Nirob TV</span>-তে</h1>
+        <p class="sub">চ্যানেল বেছে নিয়ে বৈধ লাইভ স্ট্রিম উপভোগ করুন।</p>
+      </div>
+      <div class="hero-chip">● ON AIR</div>
+    </section>
+
+    <section class="player-layout">
+      <div class="player-panel">
+        <div class="player-heading"><div><span class="live-pill">LIVE</span><strong id="nowTitle">কোনো চ্যানেল নির্বাচন করা হয়নি</strong></div><span id="playerStatus">প্রস্তুত</span></div>
+        <div class="video-wrap">
+          <video id="video" controls playsinline poster="https://placehold.co/1280x720/101a2d/ffffff?text=NIROB+TV"></video>
+          <div class="empty-state" id="emptyState"><div class="play-icon">▶</div><strong>চ্যানেল নির্বাচন করুন</strong><span>ডান পাশের তালিকা থেকে একটি চ্যানেল বেছে নিন</span></div>
+        </div>
+        <div class="player-footer"><span>নির্বাচিত চ্যানেল: <b id="selectedName">—</b></span><button id="fullscreenBtn" class="outline-btn" type="button">⛶ ফুলস্ক্রিন</button></div>
+        <p class="notice" id="notice">স্ট্রিম চালু করতে channel list-এ নিজের অনুমোদিত .m3u8 বা MP4 লিংক যোগ করুন।</p>
+      </div>
+
+      <aside class="channels-panel">
+        <div class="panel-title"><div><h2>চ্যানেল তালিকা</h2><p>আপনার পছন্দের চ্যানেল নির্বাচন করুন</p></div><span id="channelCount">0</span></div>
+        <label class="search-box"><span>⌕</span><input id="searchInput" type="search" placeholder="চ্যানেল খুঁজুন..."></label>
+        <nav class="categories" id="categories"></nav>
+        <div class="channel-list" id="channelList"></div>
+      </aside>
+    </section>
+    <footer>© <span id="year"></span> Nirob TV. সর্বস্বত্ব সংরক্ষিত।</footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
