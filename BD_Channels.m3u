@@ -1,0 +1,65 @@
+#EXTM3U url-tvg="https://raw.githubusercontent.com/abusaeeidx/Mrgify-BDIX-IPTV/main/epg.xml" tvg-shift=0 cache=1000
+#EXTINF:-1 tvg-id="deshi.tv" tvg-name="Deshi TV" tvg-logo="https://i.ibb.co/8KH8t9W/deshi-tv.png" group-title="BD | Entertainment",Deshi TV (720p)
+https://deshitv.deshitv24.net/live/myStream/playlist.m3u8
+#EXTINF:-1 tvg-id="ananda.tv.1" tvg-name="Ananda TV" tvg-logo="https://i.ibb.co/6H0KJvB/ananda-tv.png" group-title="BD | Entertainment",Ananda TV
+https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/anandatv.stream/live-orgin/anandatv.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="mytv" tvg-name="My TV" tvg-logo="https://i.ibb.co/N3Jq5yX/mytv.png" group-title="BD | Entertainment",My TV
+https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/mytv-up-off.stream/live-orgin/mytv-up-off.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="greentv" tvg-name="Green TV" tvg-logo="https://i.ibb.co/Qnt6VJm/green-tv.png" group-title="BD | Entertainment",Green TV (1080p)
+https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/greentv.stream/live-orgin/greentv.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="channels" tvg-name="Channel S" tvg-logo="https://i.ibb.co/r4Q5yQR/channel-s.png" group-title="BD | Entertainment",Channel S
+https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/channels.stream/live-orgin/channels.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="gazi.tv" tvg-name="Gazi TV" tvg-logo="https://i.ibb.co/V3j9F8X/gazi-tv.png" group-title="BD | Entertainment",Gazi TV
+https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/gazibdz.stream/live-orgin/gazibdz.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="boishakhi.tv.1" tvg-name="Boishakhi TV" tvg-logo="https://i.ibb.co/X8Q9F2K/boishakhi-tv.png" group-title="BD | Entertainment",Boishakhi TV
+https://boishakhi.sonarbanglatv.com/boishakhi/boishakhitv/index.m3u8
+#EXTINF:-1 tvg-id="maasranga.tv.1" tvg-name="Maasranga TV" tvg-logo="https://i.ibb.co/K0p3X7V/maasranga-tv.png" group-title="BD | Entertainment",Maasranga TV (720p)
+http://tvsen5.aynascope.net/maasrangatv/index.m3u8
+#EXTINF:-1 tvg-id="rtv.1" tvg-name="RTV" tvg-logo="https://i.ibb.co/9ckX5Tn/rtv.png" group-title="BD | Entertainment",RTV (720p)
+http://tvsen5.aynascope.net/RtvHD/index.m3u8
+#EXTINF:-1 tvg-id="tsports" tvg-name="T Sports" tvg-logo="https://i.ibb.co/2FqY9Qp/tsports.png" group-title="BD | Sports",T Sports (1080p)
+https://tvsen5.aynaott.com/TnMn5kZz8aLm/index.m3u8
+#EXTINF:-1 tvg-id="duronto.tv" tvg-name="Duronto TV" tvg-logo="https://i.ibb.co/Ky2p8nJ/duronto-tv.png" group-title="BD | Entertainment",Duronto TV (720p)
+https://tvsen6.aynaott.com/6xyZ3N4oHv2KBJdB6W4p/index.m3u8
+#EXTINF:-1 tvg-id="maasranga.tv.2" tvg-name="Maasranga TV" tvg-logo="https://i.ibb.co/K0p3X7V/maasranga-tv.png" group-title="BD | Entertainment",Maasranga TV (720p) ALT
+https://tvsen5.aynaott.com/maasrangatv/index.m3u8
+#EXTINF:-1 tvg-id="rtv.2" tvg-name="RTV" tvg-logo="https://i.ibb.co/9ckX5Tn/rtv.png" group-title="BD | Entertainment",RTV (720p) ALT
+https://tvsen5.aynaott.com/RtvHD/index.m3u8
+#EXTINF:-1 tvg-id="ntv.1" tvg-name="NTV" tvg-logo="https://i.ibb.co/Ky5Q7vK/ntv.png" group-title="BD | Entertainment",NTV (720p)
+https://tvsen5.aynaott.com/xV4jEKf3D9zc/index.m3u8
+#EXTINF:-1 tvg-id="nexus.tv" tvg-name="Nexus TV" tvg-logo="https://i.ibb.co/D7hQ3Xp/nexus-tv.png" group-title="BD | Entertainment",Nexus TV (576p)
+https://tvsen6.aynaott.com/Epm7WrFa/index.m3u8
+#EXTINF:-1 tvg-id="rajdhani.tv" tvg-name="Rajdhani TV" tvg-logo="https://i.ibb.co/5MvH2Jp/rajdhani-tv.png" group-title="BD | Entertainment",Rajdhani TV (1080p)
+https://stream.shariarsuvo.com/hls5/rajdhanicable.m3u8
+#EXTINF:-1 tvg-id="ekushey.tv" tvg-name="Ekushey TV" tvg-logo="https://i.ibb.co/Bf0K5Xq/ekushey-tv.png" group-title="BD | Entertainment",Ekushey TV (480p)
+https://ekusheyserver.com/etvlivesn.m3u8
+#EXTINF:-1 tvg-id="ananda.tv.2" tvg-name="Ananda TV" tvg-logo="https://i.ibb.co/6H0KJvB/ananda-tv.png" group-title="BD | Entertainment",Ananda TV ALT
+https://tvsen6.aynaott.com/LeUAm4F1iixYns3s3Non/index.m3u8
+#EXTINF:-1 tvg-id="atn.news" tvg-name="ATN News" tvg-logo="https://i.ibb.co/X2P9yQJ/atn-news.png" group-title="BD | News",ATN News
+https://tvsen6.aynaott.com/da6WMXAk/index.m3u8
+#EXTINF:-1 tvg-id="btv.chattogram" tvg-name="BTV Chattogram" tvg-logo="https://i.ibb.co/tXqV5Kn/btv-chattogram.png" group-title="BD | News",BTV Chattogram
+https://tvsen6.aynaott.com/TjGR1GcxKetHNVcMVxbq/index.m3u8
+#EXTINF:-1 tvg-id="channel.i" tvg-name="Channel I" tvg-logo="https://i.ibb.co/FwVkQ9M/channel-i.png" group-title="BD | Entertainment",Channel I
+https://tvsen6.aynaott.com/FNHpYvGZ7FkCE10PwTHm/index.m3u8
+#EXTINF:-1 tvg-id="boishakhi.tv.2" tvg-name="Boishakhi TV" tvg-logo="https://i.ibb.co/X8Q9F2K/boishakhi-tv.png" group-title="BD | Entertainment",Boishakhi TV ALT
+https://tvsen6.aynaott.com/1d3uG9VCgrR9DRtWZM57/index.m3u8
+#EXTINF:-1 tvg-id="rtv.3" tvg-name="RTV" tvg-logo="https://i.ibb.co/9ckX5Tn/rtv.png" group-title="BD | Entertainment",RTV ALT2
+http://tvsen5.aynascope.net/RtvHD/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1 tvg-id="desh.tv.2" tvg-name="Desh TV" tvg-logo="https://i.ibb.co/8KH8t9W/deshi-tv.png" group-title="BD | Entertainment",Desh TV ALT
+https://tvsen6.aynaott.com/ryFkXfd1a4CQ7mMdc820/index.m3u8
+#EXTINF:-1 tvg-id="ekattor.tv" tvg-name="Ekattor TV" tvg-logo="https://i.ibb.co/FnY7pKR/ekattor-tv.png" group-title="BD | Entertainment",Ekattor TV
+https://tvsen6.aynaott.com/EWDrV5QskgarZEUBb3pU/index.m3u8
+#EXTINF:-1 tvg-id="ekushe.etv" tvg-name="Ekushe ETV" tvg-logo="https://i.ibb.co/Bf0K5Xq/ekushey-tv.png" group-title="BD | Entertainment",Ekushe ETV
+https://tvsen6.aynaott.com/y4mEVZNAbeNWTbd6Z2Pw/index.m3u8
+#EXTINF:-1 tvg-id="mytv.2" tvg-name="My TV" tvg-logo="https://i.ibb.co/N3Jq5yX/mytv.png" group-title="BD | Entertainment",My TV ALT
+https://tvsen6.aynaott.com/XMpHaEf0ANBhv8w6NWR7/index.m3u8
+#EXTINF:-1 tvg-id="ntv.2" tvg-name="NTV" tvg-logo="https://i.ibb.co/Ky5Q7vK/ntv.png" group-title="BD | Entertainment",NTV ALT
+https://tvsen5.aynaott.com/xV4jEKf3D9zc/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1 tvg-id="tsports.2" tvg-name="T Sports" tvg-logo="https://i.ibb.co/2FqY9Qp/tsports.png" group-title="BD | Sports",T Sports ALT
+https://tvsen5.aynaott.com/TnMn5kZz8aLm/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1 tvg-id="sa.tv" tvg-name="SA TV" tvg-logo="https://i.ibb.co/Qp5M2Xb/sa-tv.png" group-title="BD | Entertainment",SA TV
+https://tvsen6.aynaott.com/rELXiuUXqbgzPb06Npom/index.m3u8
+#EXTINF:-1 tvg-id="bijoy.tv" tvg-name="Bijoy TV" tvg-logo="https://i.ibb.co/G5F9K2p/bijoy-tv.png" group-title="BD | Entertainment",Bijoy TV
+https://stream.ottplus.live/live/bijoy_tv_abr/live/bijoy_tv_720/chunks.m3u8
+#EXTINF:-1 tvg-id="mohona.tv" tvg-name="Mohona TV" tvg-logo="https://i.ibb.co/Q9X2Hfn/mohona-tv.png" group-title="BD | Entertainment",Mohona TV
+https://stream.ottplus.live/live/mohona_tv_abr/index.m3u8
